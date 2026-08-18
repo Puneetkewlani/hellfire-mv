@@ -1,0 +1,113 @@
+.row {
+  margin-bottom: 40px;
+}
+
+.rowTitle {
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  padding: 0 20px;
+}
+
+.rowContainer {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 20px;
+}
+
+.rowMovies {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  flex: 1;
+  scrollbar-width: thin;
+  scrollbar-color: #e50914 transparent;
+}
+
+.rowMovies::-webkit-scrollbar {
+  height: 8px;
+}
+
+.rowMovies::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.rowMovies::-webkit-scrollbar-thumb {
+  background: #e50914;
+  border-radius: 4px;
+}
+
+.movieItem {
+  flex: 0 0 calc(25% - 6px);
+  min-width: 150px;
+}
+
+.arrowButton {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  border: none;
+  color: white;
+  width: 48px;
+  height: 48px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  z-index: 10;
+}
+
+.arrowButton:hover {
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.left {
+  left: 0;
+}
+
+.right {
+  right: 0;
+}
+
+.rowLoading {
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+@media screen and (max-width: 1200px) {
+  .movieItem {
+    flex: 0 0 calc(33.333% - 6px);
+    min-width: 120px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .movieItem {
+    flex: 0 0 calc(50% - 4px);
+    min-width: 100px;
+  }
+
+  .arrowButton {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .movieItem {
+    flex: 0 0 calc(100% - 8px);
+    min-width: 80px;
+  }
+
+  .rowTitle {
+    font-size: 16px;
+  }
+}

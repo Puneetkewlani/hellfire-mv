@@ -1,0 +1,134 @@
+.home {
+  background: #141414;
+  min-height: 100vh;
+  color: white;
+}
+
+.rowsContainer {
+  padding: 40px 0;
+  max-width: 100%;
+}
+
+.freeSection {
+  padding: 0 60px 60px;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.sectionHeader h2 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.archiveLink {
+  color: #f5f5f5;
+  text-decoration: none;
+  opacity: 0.8;
+}
+
+.archiveLink:hover {
+  opacity: 1;
+}
+
+.freeGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.freeCard {
+  position: relative;
+  background: linear-gradient(135deg, rgba(229, 9, 20, 0.12), rgba(255, 255, 255, 0.05));
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 18px;
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.freeBadge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #e50914;
+  color: #fff;
+  font-size: 10px;
+  padding: 5px 8px;
+  border-radius: 999px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.freeCard h3 {
+  margin: 0 0 12px 0;
+  font-size: 22px;
+}
+
+.freeCard p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.6;
+}
+
+.freeActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.netflixButton,
+.archiveButton {
+  text-decoration: none;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.netflixButton:hover,
+.archiveButton:hover {
+  transform: translateY(-2px);
+}
+
+.netflixButton {
+  background: rgba(229, 9, 20, 0.85);
+}
+
+.archiveButton {
+  background: rgba(124, 58, 237, 0.8);
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: #000;
+  color: white;
+  font-size: 24px;
+}
+
+@media screen and (max-width: 768px) {
+  .freeSection {
+    padding: 0 20px 40px;
+  }
+
+  .sectionHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

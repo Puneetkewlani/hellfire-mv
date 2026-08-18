@@ -1,0 +1,172 @@
+.hero {
+  height: 600px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background-size: cover;
+  background-position: center;
+  margin-top: 80px;
+}
+
+.heroOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.3) 50%, transparent 100%);
+}
+
+.heroContent {
+  position: relative;
+  z-index: 2;
+  max-width: 600px;
+  padding: 60px;
+  color: white;
+}
+
+.heroTitle {
+  font-size: 48px;
+  font-weight: 700;
+  margin: 0 0 20px 0;
+  line-height: 1.2;
+}
+
+.heroOverview {
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 0 0 30px 0;
+  opacity: 0.9;
+}
+
+.heroStats {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.rating {
+  color: #e50914;
+  font-weight: 600;
+}
+
+.releaseDate {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.heroButtons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.heroButtons a {
+  text-decoration: none;
+}
+
+.watchNowButton,
+.playButton,
+.infoButton {
+  padding: 12px 32px;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+.watchNowButton {
+  background: #e50914;
+  color: white;
+}
+
+.watchNowButton:hover {
+  background: #c20812;
+  transform: scale(1.05);
+}
+
+.playButton {
+  background: #e50914;
+  color: white;
+}
+
+.playButton:hover {
+  background: #c20812;
+  transform: scale(1.05);
+}
+
+.infoButton {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.infoButton:hover {
+  background: rgba(255, 255, 255, 0.3);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.heroLoading {
+  height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  margin-top: 80px;
+  background: #000;
+}
+
+@media screen and (max-width: 768px) {
+  .hero {
+    height: 400px;
+    margin-top: 80px;
+  }
+
+  .heroContent {
+    padding: 40px;
+    max-width: 100%;
+  }
+
+  .heroTitle {
+    font-size: 32px;
+  }
+
+  .heroOverview {
+    font-size: 14px;
+  }
+
+  .heroButtons {
+    flex-wrap: wrap;
+  }
+
+  .playButton,
+  .infoButton {
+    flex: 1;
+    min-width: 140px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .heroContent {
+    padding: 20px;
+  }
+
+  .heroTitle {
+    font-size: 24px;
+    margin-bottom: 12px;
+  }
+
+  .heroOverview {
+    display: none;
+  }
+
+  .heroStats {
+    margin-bottom: 20px;
+  }
+}

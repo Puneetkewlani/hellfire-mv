@@ -1,0 +1,126 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 80px;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.7) 10%, transparent);
+  display: flex;
+  align-items: center;
+  z-index: 1000;
+  padding: 0 50px;
+  box-sizing: border-box;
+}
+
+.navContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.logo {
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.netflixLogo {
+  color: #e50914;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navMenu {
+  display: flex;
+  gap: 30px;
+  margin-left: 50px;
+}
+
+.navLink {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.navLink:hover {
+  color: #e50914;
+}
+
+.searchForm {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  padding: 8px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.searchInput {
+  background: transparent;
+  border: none;
+  color: white;
+  outline: none;
+  width: 200px;
+  font-size: 14px;
+}
+
+.searchInput::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.searchButton {
+  background: none;
+  border: none;
+  color: #e50914;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.menuIcon {
+  display: none;
+  cursor: pointer;
+  color: white;
+  font-size: 24px;
+}
+
+@media screen and (max-width: 768px) {
+  .navbar {
+    padding: 0 20px;
+  }
+
+  .navMenu {
+    position: absolute;
+    top: 80px;
+    left: 0;
+    right: 0;
+    background: rgba(0, 0, 0, 0.95);
+    flex-direction: column;
+    gap: 0;
+    margin-left: 0;
+    display: none;
+  }
+
+  .navMenu.active {
+    display: flex;
+  }
+
+  .navLink {
+    padding: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .menuIcon {
+    display: flex;
+  }
+
+  .searchForm {
+    display: none;
+  }
+}

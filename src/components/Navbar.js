@@ -40,6 +40,9 @@ function Navbar() {
           <Link to="/community" className={styles.navLink}>
             Community
           </Link>
+          <Link to="/login" className={styles.loginLink}>
+            Login
+          </Link>
         </div>
 
         <form className={styles.searchForm} onSubmit={handleSearch}>

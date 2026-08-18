@@ -35,11 +35,13 @@
 
 .navMenu {
   display: flex;
+  align-items: center;
   gap: 30px;
   margin-left: 50px;
 }
 
-.navLink {
+.navLink,
+.loginLink {
   color: #fff;
   text-decoration: none;
   font-size: 16px;
@@ -47,8 +49,16 @@
   transition: color 0.3s ease;
 }
 
-.navLink:hover {
+.navLink:hover,
+.loginLink:hover {
   color: #e50914;
+}
+
+.loginLink {
+  padding: 10px 18px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
 }
 
 .searchForm {
@@ -105,15 +115,24 @@
     gap: 0;
     margin-left: 0;
     display: none;
+    padding: 12px 0;
   }
 
   .navMenu.active {
     display: flex;
   }
 
-  .navLink {
-    padding: 20px;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  .navLink,
+  .loginLink {
+    padding: 18px 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    width: 100%;
+  }
+
+  .loginLink {
+    margin: 0 12px 8px;
+    width: auto;
+    text-align: center;
   }
 
   .menuIcon {

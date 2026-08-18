@@ -5,6 +5,7 @@ import MovieDetail from './pages/MovieDetail';
 import Search from './pages/Search';
 import Browse from './pages/Browse';
 import Community from './pages/Community';
+import Auth from './pages/Auth';
 import './App.css';
 
 function App() {
@@ -18,6 +19,8 @@ function App() {
         <Route path="/browse" element={<Browse />} />
         <Route path="/trending" element={<Browse />} />
         <Route path="/community" element={<Community />} />
+        <Route path="/login" element={<Auth mode="login" />} />
+        <Route path="/register" element={<Auth mode="register" />} />
       </Routes>
     </Router>
   );
